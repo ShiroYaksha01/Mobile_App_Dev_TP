@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-
-import 'exercises/exercise3.dart';
-import 'exercises/exercise4.dart';
-import 'exercises/exercise5.dart';
+import 'router.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,20 +10,14 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       title: 'Flutter Exercises',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
-      // home: const ProfileCardScreen(),
-      // home: const ProductCardScreen(),
-      home: const DashboardScreen(),
+      routerConfig: goRouter,
     );
   }
 }
-
-
-
-
